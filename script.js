@@ -16,6 +16,7 @@ const bookingForm = document.querySelector('#bookingForm');
 const providerGrid = document.querySelector('#providerGrid');
 const continueBooking = document.querySelector('#continueBooking');
 const selectedProvider = document.querySelector('#selectedProvider');
+const selectedServiceDisplay = document.querySelector('#selectedServiceDisplay');
 let provider = null;
 
 const serviceSelect = bookingForm.querySelector('select[name="service"]');
@@ -33,7 +34,25 @@ function whatsappUrl(message = '') {
   return `https://wa.me/${WHATSAPP_NUMBER}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
 }
 function openWhatsApp(message) { window.open(whatsappUrl(message), '_blank', 'noopener,noreferrer'); }
-function openBooking() {
+function syncSelectedService(serviceName = '') {
+  if (!serviceSelect) return;
+
+  if (serviceName) {
+    serviceSelect.value = serviceName;
+    serviceSelect.disabled = true;
+    serviceSelect.setAttribute('aria-readonly', 'true');
+    selectedServiceDisplay.hidden = false;
+    selectedServiceDisplay.textContent = `Selected service: ${serviceName}`;
+    return;
+  }
+
+  serviceSelect.disabled = false;
+  serviceSelect.removeAttribute('aria-readonly');
+  selectedServiceDisplay.hidden = true;
+  selectedServiceDisplay.textContent = '';
+}
+function openBooking(serviceName = '') {
+  syncSelectedService(serviceName);
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
@@ -44,7 +63,10 @@ function closeBooking() {
   document.body.style.overflow = '';
 }
 
-document.querySelectorAll('[data-book]').forEach((button) => button.addEventListener('click', openBooking));
+document.querySelectorAll('[data-book]').forEach((button) => {
+  const serviceName = button.dataset.service || '';
+  button.addEventListener('click', () => openBooking(serviceName));
+});
 document.querySelectorAll('[data-close-modal]').forEach((button) => button.addEventListener('click', closeBooking));
 document.querySelectorAll('[data-whatsapp]').forEach((button) => button.addEventListener('click', () => openWhatsApp('Hello THE SWEET FINISH, I would like to ask about your treatments.')));
 document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeBooking(); });
