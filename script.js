@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = '254182095210';
+const WHATSAPP_NUMBER = '254186024410';
 const PROVIDERS = [
   { name: 'First Available Therapist', specialty: 'We’ll match you with a therapist for your preferred treatment.', photo: 'assets/provider-placeholder.svg' },
   { name: 'Sophia', specialty: 'Swedish & Deep Tissue Massage Therapist', photo: 'assets/providers/sophia.jpg' },
@@ -70,7 +70,10 @@ document.querySelectorAll('[data-book]').forEach((button) => {
   button.addEventListener('click', () => openBooking(serviceName));
 });
 document.querySelectorAll('[data-close-modal]').forEach((button) => button.addEventListener('click', closeBooking));
-document.querySelectorAll('[data-whatsapp]').forEach((button) => button.addEventListener('click', () => openWhatsApp('Hello THE SWEET FINISH, I would like to ask about your treatments.')));
+document.querySelectorAll('[data-whatsapp]').forEach((button) => button.addEventListener('click', (event) => {
+  event.preventDefault();
+  openWhatsApp('Hello THE SWEET FINISH, I would like to ask about your treatments.');
+}));
 document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeBooking(); });
 
 toggleProviders();

@@ -25,15 +25,20 @@
     .hero-lockup-subtitle { margin-top: 6px; color: var(--gold); font-size: .58rem; letter-spacing: .22em; }
     .pre-hero-logo { display: flex; justify-content: center; padding: 18px 24px; background: linear-gradient(180deg, #18121f 0%, #24142d 52%, #18121f 100%); }
     .pre-hero-logo img { width: min(220px, 55vw); height: auto; display: block; }
-    .floating-whatsapp { bottom: 88px; }
+    .floating-contact-actions { position: fixed; right: 24px; bottom: 88px; z-index: 20; display: flex; flex-direction: column; gap: 12px; }
+    .floating-contact-action { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 30px #0008; }
+    .floating-contact-action svg { width: 28px; height: 28px; fill: currentColor; }
+    .floating-contact-whatsapp { background: #25d366; }
+    .floating-contact-call { background: var(--primary); }
     .package-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 34%); overflow: hidden; }
     .package-card img { width: 100%; height: 100%; min-height: 220px; object-fit: cover; }
     .package-card-content { padding: 44px 52px; }
     @media (max-width: 800px) { .package-card { display: block; } .package-card-content { padding: 30px 24px; } }
-    @media (max-width: 480px) { .brand-logo { width: 94px; height: 56px; } .hero-lockup { margin-bottom: 24px; } .hero-lockup img { width: 118px; height: 80px; } .hero-lockup-copy { margin-right: 10px; } .hero-lockup-name { font-size: .82rem; letter-spacing: .12em; } .floating-whatsapp { bottom: 72px; } }
+    @media (max-width: 480px) { .brand-logo { width: 94px; height: 56px; } .hero-lockup { margin-bottom: 24px; } .hero-lockup img { width: 118px; height: 80px; } .hero-lockup-copy { margin-right: 10px; } .hero-lockup-name { font-size: .82rem; letter-spacing: .12em; } }
+    @media (max-width: 800px) { .floating-contact-actions { right: 16px; } }
   </style>
 </head>
-<body class="has-mobile-quick-actions">
+<body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home" aria-label="THE SWEET FINISH home">
@@ -93,21 +98,23 @@
 
     <section class="standards container section-pad"><div class="section-heading centered"><p class="eyebrow">Why Choose Us</p><h2>The Sweet Finish Standard</h2><div class="luxe-divider"></div></div><div class="standard-grid"><article><span class="standard-icon">✦</span><h3>Professional Therapists</h3><p>Trained, attentive and focused on your comfort.</p></article><article><span class="standard-icon">✦</span><h3>Dedicated Treatment Rooms</h3><p>Every session takes place in a comfortable treatment suite.</p></article><article><span class="standard-icon">✦</span><h3>Premium Environment</h3><p>Considered lighting, fresh linens and calm throughout.</p></article><article><span class="standard-icon">✦</span><h3>Convenient Stima Lane Location</h3><p>Easy access at Keights Court.</p></article></div></section>
 
-    <section class="contact" id="contact"><div class="container contact-inner"><p class="eyebrow">Contact</p><h2>Reserve or simply say hello</h2><address>⌖ <span>Keights Court, Stima Lane, Nairobi.</span></address><div class="contact-actions"><a class="button button-primary" data-whatsapp>◔ Chat on WhatsApp</a><a class="button button-outline" href="tel:0182095210">⌕ Call 0182095210</a><a class="button button-card" href="https://www.google.com/maps/dir/?api=1&destination=-1.257722%2C36.799833&travelmode=driving" target="_blank" rel="noopener">↗ Get Directions · Call on reaching</a><button class="button button-card" data-book>Book Now</button></div></div></section>
+    <section class="contact" id="contact"><div class="container contact-inner"><p class="eyebrow">Contact</p><h2>Reserve or simply say hello</h2><address>⌖ <span>Keights Court, Stima Lane, Nairobi.</span></address><div class="contact-actions"><a class="button button-primary" href="https://wa.me/254186024410" data-whatsapp>◔ Chat on WhatsApp</a><a class="button button-outline" href="tel:+254186024410">⌕ Call 0186024410</a><a class="button button-card" href="https://www.google.com/maps/dir/?api=1&destination=-1.257722%2C36.799833&travelmode=driving" target="_blank" rel="noopener">↗ Get Directions · Call on reaching</a><button class="button button-card" data-book>Book Now</button></div></div></section>
   </main>
 
-  <footer><div class="container footer-grid"><div><img src="assets/branding/logo.jpg" alt="THE SWEET FINISH logo" class="footer-logo"><h3>THE SWEET FINISH</h3><p>Relax. Restore. Reconnect.</p></div><div><p class="eyebrow">Explore</p><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></div><div><p class="eyebrow">Visit & Contact</p><p>Keights Court,<br>Stima Lane,<br>Nairobi.</p><a data-whatsapp>◔ Chat on WhatsApp</a><a href="tel:0182095210">⌕ Call 0182095210</a></div></div><div class="copyright">© 2026 THE SWEET FINISH, Stima Lane, Nairobi. All rights reserved. <a href="privacy.html">Privacy Policy</a></div></footer>
+  <footer><div class="container footer-grid"><div><img src="assets/branding/logo.jpg" alt="THE SWEET FINISH logo" class="footer-logo"><h3>THE SWEET FINISH</h3><p>Relax. Restore. Reconnect.</p></div><div><p class="eyebrow">Explore</p><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></div><div><p class="eyebrow">Visit & Contact</p><p>Keights Court,<br>Stima Lane,<br>Nairobi.</p><a href="https://wa.me/254186024410" data-whatsapp>◔ Chat on WhatsApp</a><a href="tel:+254186024410">⌕ Call 0186024410</a></div></div><div class="copyright">© 2026 THE SWEET FINISH, Stima Lane, Nairobi. All rights reserved. <a href="privacy.html">Privacy Policy</a></div></footer>
 
-  <div class="mobile-quick-actions" aria-label="Quick contact actions">
-    <button class="mobile-quick-action mobile-quick-whatsapp" type="button" data-whatsapp>Chat on WhatsApp</button>
-    <a class="mobile-quick-action mobile-quick-call" href="tel:0186024410">Call 0186024410</a>
+  <div class="floating-contact-actions" role="group" aria-label="Quick contact actions">
+    <a class="floating-contact-action floating-contact-whatsapp" href="https://wa.me/254186024410" data-whatsapp aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M16 3.2A12.8 12.8 0 0 0 5 22.5L3.2 28.8l6.5-1.7A12.8 12.8 0 1 0 16 3.2Zm0 23.3a10.5 10.5 0 0 1-5.3-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.5 10.5 0 1 1 16 26.5Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.6-.8-2.7-1.4-3.8-3.2-.3-.5.3-.4.8-1.4.1-.2.1-.4 0-.6s-.7-1.7-.9-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5 0-.2-.2-.3-.5-.5Z" />
+      </svg>
+    </a>
+    <a class="floating-contact-action floating-contact-call" href="tel:+254186024410" aria-label="Call 0186024410" title="Call 0186024410">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.56 3.58.56.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.19 2.46.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z" />
+      </svg>
+    </a>
   </div>
-
-  <a class="floating-whatsapp" data-whatsapp aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-      <path d="M16 3.2A12.8 12.8 0 0 0 5 22.5L3.2 28.8l6.5-1.7A12.8 12.8 0 1 0 16 3.2Zm0 23.3a10.5 10.5 0 0 1-5.3-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.5 10.5 0 1 1 16 26.5Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.6-.8-2.7-1.4-3.8-3.2-.3-.5.3-.4.8-1.4.1-.2.1-.4 0-.6s-.7-1.7-.9-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5 0-.2-.2-.3-.5-.5Z" />
-    </svg>
-  </a>
 
   <div class="booking-modal" id="bookingModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="booking-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle"><button class="modal-close" data-close-modal aria-label="Close booking">×</button><div id="providerStep"><p class="eyebrow">Booking</p><h2 id="bookingTitle">Choose your provider</h2><p class="muted">Choose a therapist or let us select the first available.</p><div class="provider-grid" id="providerGrid"></div><button class="button button-primary full" id="continueBooking">Continue to booking <span>↗</span></button></div><form id="bookingForm" hidden><p class="eyebrow">Complete your booking</p><h2>Reserve Your Session</h2><p class="muted">Choose your preferred treatment, date and time.</p><div class="selected-provider" id="selectedProvider"></div><div class="form-grid"><label>Full Name<input name="name" required placeholder="Your name"></label><label>Phone Number<input name="phone" required type="tel" placeholder="Your phone number"></label><label>Email Address (optional)<input name="email" type="email" placeholder="Your email address"></label><label>Service<select name="service" required><option value="">Select a service</option><option>Swedish Massage</option><option>Deep Tissue Massage</option><option>Reflexology</option><option>Sports Massage</option><option>Normal Massage</option></select></label><p class="form-privacy wide"><a href="privacy.html">Privacy Policy</a> · Your details are used to handle your appointment request.</p><label>Preferred Date<input name="date" required type="date"></label><label>Preferred Time<select name="time" required><option value="">Select a time</option><option>10:00 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>4:00 PM</option><option>6:00 PM</option></select></label><label class="wide">Notes (optional)<textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label></div><p class="form-note">Your request is sent to the spa and a member of our team confirms your appointment.</p><button class="button button-primary full" type="submit">Complete in WhatsApp <span>↗</span></button></form></div></div>
   <script src="script.js"></script>
