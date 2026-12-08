@@ -12,41 +12,19 @@
 
 ## Website images
 
-The images below are listed in the same order they appear on the website.
+The website uses these spa and wellness images:
 
-1. Hero image
+- Hero: `assets/hero/hero-room.jpg`
+- Swedish massage: `assets/services/swedish.jpg`
+- Deep tissue massage: `assets/services/deep-tissue.jpg`
+- Reflexology: `assets/services/reflexology.jpg`
+- Sports massage: `assets/services/sports.jpg`
+- Classic massage: `assets/services/normal.jpg`
+- Thai massage: `assets/services/thai-massage-nairobi.jpg`
+- Wellness package: `assets/packages/wellness-package-nairobi.jpg`
+- About the spa: `assets/about/about-spa.jpg`
 
-	![Quiet massage room](assets/hero-room.jpg)
-
-2. Swedish Massage
-
-	![Swedish massage](assets/svc-swedish.jpg)
-
-3. Deep Tissue Massage
-
-	![Deep tissue massage](assets/svc-deep-tissue.jpg)
-
-4. Reflexology
-
-	![Reflexology treatment](assets/svc-reflexology.jpg)
-
-5. Sports Massage
-
-	![Sports massage](assets/svc-sports.jpg)
-
-6. Normal Massage
-
-	![Normal massage](assets/svc-normal.jpg)
-
-7. Sensual Massage
-
-	![Sensual massage](assets/svc-sensual.jpg)
-
-8. About Us
-
-	![Elegant private spa interior](assets/about-spa.jpg)
-
-The booking dialog uses the provider photos in `assets/providers/`. The uploaded `assets/logo.jpg` is used for both the site logo and favicon.
+The booking dialog uses therapist photos in `assets/providers/`. The uploaded `assets/branding/logo.jpg` is used for the site logo.
 
 ## Deploying on Netlify
 
