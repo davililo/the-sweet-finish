@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = '254186024410';
+const WHATSAPP_NUMBER = '254142913506';
 const PROVIDERS = [
   { name: 'First Available Therapist', specialty: 'We’ll match you with a therapist for your preferred treatment.', photo: 'assets/provider-placeholder.svg' },
   { name: 'Sophia', specialty: 'Swedish & Deep Tissue Massage Therapist', photo: 'assets/providers/sophia.jpg' },
